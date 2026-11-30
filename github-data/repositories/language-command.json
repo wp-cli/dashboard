@@ -2,10 +2,10 @@
 "schema":2,
 "default_branch":"main",
 "archived":false,
-"pushed_at":"2026-11-25T11:42:27Z",
+"pushed_at":"2026-11-30T11:14:49Z",
 "open_issues":0,
 "open_pull_requests":1,
-"milestone":null,
+"milestone":{"title":"3.0.3","url":"https://github.com/wp-cli/language-command/milestone/39","due_on":null,"open":1,"closed":0},
 "release":{"tag":"v3.0.2","url":"https://github.com/wp-cli/language-command/releases/tag/v3.0.2","published_at":"2026-11-02T15:30:44Z"},
 "unreleased":{"total":3,"human":3,"url":"https://github.com/wp-cli/language-command/compare/v3.0.2...main"},
 "ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/language-command/actions/runs/46334470630","at":"2026-11-30T01:30:21Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/language-command/actions/runs/46340903008","at":"2026-11-30T02:31:04Z"}}
