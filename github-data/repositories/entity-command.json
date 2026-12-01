@@ -3,7 +3,7 @@
 "default_branch":"main",
 "archived":false,
 "pushed_at":"2026-11-26T17:36:53Z",
-"open_issues":4,
+"open_issues":5,
 "open_pull_requests":3,
 "milestone":null,
 "release":{"tag":"v3.0.6","url":"https://github.com/wp-cli/entity-command/releases/tag/v3.0.6","published_at":"2026-11-26T17:36:54Z"},
