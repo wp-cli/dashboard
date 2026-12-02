@@ -3,7 +3,7 @@
 "default_branch":"main",
 "archived":false,
 "pushed_at":"2026-12-02T12:51:07Z",
-"open_issues":16,
+"open_issues":15,
 "open_pull_requests":1,
 "milestone":{"title":"5.6.1","url":"https://github.com/wp-cli/wp-cli-tests/milestone/146","due_on":null,"open":0,"closed":1},
 "release":{"tag":"v5.6.0","url":"https://github.com/wp-cli/wp-cli-tests/releases/tag/v5.6.0","published_at":"2026-11-26T17:38:00Z"},
