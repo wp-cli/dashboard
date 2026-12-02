@@ -8,5 +8,5 @@
 "milestone":null,
 "release":{"tag":"v3.0.1","url":"https://github.com/wp-cli/maintenance-mode-command/releases/tag/v3.0.1","published_at":"2026-10-30T17:03:42Z"},
 "unreleased":{"total":4,"human":4,"url":"https://github.com/wp-cli/maintenance-mode-command/compare/v3.0.1...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/maintenance-mode-command/actions/runs/46788312631","at":"2026-12-02T01:39:56Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/maintenance-mode-command/actions/runs/46561891176","at":"2026-12-01T02:33:14Z"}}
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/maintenance-mode-command/actions/runs/46788312631","at":"2026-12-02T01:39:56Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/maintenance-mode-command/actions/runs/46795881456","at":"2026-12-02T02:37:19Z"}}
 }
