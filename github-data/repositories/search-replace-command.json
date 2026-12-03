@@ -4,7 +4,7 @@
 "archived":false,
 "pushed_at":"2026-11-26T19:10:04Z",
 "open_issues":9,
-"open_pull_requests":2,
+"open_pull_requests":3,
 "milestone":{"title":"4.0.0","url":"https://github.com/wp-cli/search-replace-command/milestone/53","due_on":null,"open":0,"closed":0},
 "release":{"tag":"v3.1.0","url":"https://github.com/wp-cli/search-replace-command/releases/tag/v3.1.0","published_at":"2026-11-26T17:37:37Z"},
 "unreleased":{"total":0,"human":0,"url":"https://github.com/wp-cli/search-replace-command/compare/v3.1.0...main"},
