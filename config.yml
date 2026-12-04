@@ -97,6 +97,5 @@ github_repositories:
   - wp-cli/wp-cli-bundle
   - wp-cli/wp-cli-dev
   - wp-cli/wp-cli-tests
-  - wp-cli/wp-cli.github.com
   - wp-cli/wp-config-transformer
   - wp-cli/wp-super-cache-cli
