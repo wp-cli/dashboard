@@ -3,7 +3,7 @@
     "type": "project",
     "license": "MIT",
     "require": {
-        "wp-cli/wp-cli": "^2.5"
+        "wp-cli/wp-cli": "^3.0"
     },
     "scripts": {
         "build": "wp dashboard build",
