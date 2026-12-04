@@ -2,11 +2,11 @@
 "schema":2,
 "default_branch":"main",
 "archived":false,
-"pushed_at":"2026-11-23T15:45:17Z",
+"pushed_at":"2026-12-04T19:02:32Z",
 "open_issues":1,
 "open_pull_requests":0,
 "milestone":null,
 "release":{"tag":"v1.0.2","url":"https://github.com/wp-cli/site-health-command/releases/tag/v1.0.2","published_at":"2026-10-30T17:04:42Z"},
-"unreleased":{"total":4,"human":4,"url":"https://github.com/wp-cli/site-health-command/compare/v1.0.2...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/site-health-command/actions/runs/47245100855","at":"2026-12-04T01:43:50Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/site-health-command/actions/runs/47251685659","at":"2026-12-04T02:43:05Z"}}
+"unreleased":{"total":5,"human":5,"url":"https://github.com/wp-cli/site-health-command/compare/v1.0.2...main"},
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/site-health-command/actions/runs/47404095755","at":"2026-12-04T19:02:42Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/site-health-command/actions/runs/47404095464","at":"2026-12-04T19:03:00Z"}}
 }
