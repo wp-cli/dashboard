@@ -8,5 +8,5 @@
 "milestone":null,
 "release":{"tag":"v3.0.3","url":"https://github.com/wp-cli/language-command/releases/tag/v3.0.3","published_at":"2026-12-01T13:17:29Z"},
 "unreleased":{"total":1,"human":1,"url":"https://github.com/wp-cli/language-command/compare/v3.0.3...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/language-command/actions/runs/47404031074","at":"2026-12-04T19:02:22Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/language-command/actions/runs/47404030246","at":"2026-12-04T19:02:39Z"}}
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/language-command/actions/runs/47460720138","at":"2026-12-05T01:28:58Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/language-command/actions/runs/47404030246","at":"2026-12-04T19:02:39Z"}}
 }

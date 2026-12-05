@@ -8,5 +8,5 @@
 "milestone":null,
 "release":{"tag":"v3.0.1","url":"https://github.com/wp-cli/checksum-command/releases/tag/v3.0.1","published_at":"2026-10-07T08:29:55Z"},
 "unreleased":{"total":11,"human":11,"url":"https://github.com/wp-cli/checksum-command/compare/v3.0.1...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/checksum-command/actions/runs/47403950717","at":"2026-12-04T19:01:58Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/checksum-command/actions/runs/47403950379","at":"2026-12-04T19:02:12Z"}}
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/checksum-command/actions/runs/47460679130","at":"2026-12-05T01:24:59Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/checksum-command/actions/runs/47403950379","at":"2026-12-04T19:02:12Z"}}
 }

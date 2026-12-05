@@ -8,5 +8,5 @@
 "milestone":null,
 "release":{"tag":"v3.0.4","url":"https://github.com/wp-cli/scaffold-command/releases/tag/v3.0.4","published_at":"2026-11-26T17:37:26Z"},
 "unreleased":{"total":1,"human":1,"url":"https://github.com/wp-cli/scaffold-command/compare/v3.0.4...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/scaffold-command/actions/runs/47404070636","at":"2026-12-04T19:02:38Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/scaffold-command/actions/runs/47404070206","at":"2026-12-04T19:02:50Z"}}
+"ci":{"testing":{"conclusion":"failure","url":"https://github.com/wp-cli/scaffold-command/actions/runs/47460905599","at":"2026-12-05T01:31:25Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/scaffold-command/actions/runs/47404070206","at":"2026-12-04T19:02:50Z"}}
 }
