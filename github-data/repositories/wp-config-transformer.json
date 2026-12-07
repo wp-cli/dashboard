@@ -8,5 +8,5 @@
 "milestone":{"title":"1.4.9","url":"https://github.com/wp-cli/wp-config-transformer/milestone/25","due_on":null,"open":0,"closed":2},
 "release":{"tag":"v1.4.8","url":"https://github.com/wp-cli/wp-config-transformer/releases/tag/v1.4.8","published_at":"2026-11-18T09:07:23Z"},
 "unreleased":{"total":5,"human":5,"url":"https://github.com/wp-cli/wp-config-transformer/compare/v1.4.8...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/wp-config-transformer/actions/runs/47592472597","at":"2026-12-06T01:25:06Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/wp-config-transformer/actions/runs/47597987132","at":"2026-12-06T02:38:50Z"}}
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/wp-config-transformer/actions/runs/47728486810","at":"2026-12-07T01:27:09Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/wp-config-transformer/actions/runs/47597987132","at":"2026-12-06T02:38:50Z"}}
 }
