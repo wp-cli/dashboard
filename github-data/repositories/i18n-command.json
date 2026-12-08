@@ -3,7 +3,7 @@
 "default_branch":"main",
 "archived":false,
 "pushed_at":"2026-12-08T16:57:04Z",
-"open_issues":1,
+"open_issues":2,
 "open_pull_requests":1,
 "milestone":{"title":"3.1.1","url":"https://github.com/wp-cli/i18n-command/milestone/45","due_on":null,"open":0,"closed":5},
 "release":{"tag":"v3.1.0","url":"https://github.com/wp-cli/i18n-command/releases/tag/v3.1.0","published_at":"2026-11-26T17:37:28Z"},
