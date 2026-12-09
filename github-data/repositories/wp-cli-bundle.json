@@ -5,7 +5,7 @@
 "pushed_at":"2026-12-09T06:47:39Z",
 "open_issues":2,
 "open_pull_requests":1,
-"milestone":{"title":"3.0.1","url":"https://github.com/wp-cli/wp-cli-bundle/milestone/19","due_on":null,"open":0,"closed":16},
+"milestone":null,
 "release":{"tag":"v3.0.1","url":"https://github.com/wp-cli/wp-cli-bundle/releases/tag/v3.0.1","published_at":"2026-12-01T20:38:21Z"},
 "unreleased":{"total":15,"human":6,"url":"https://github.com/wp-cli/wp-cli-bundle/compare/v3.0.1...main"},
 "ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/wp-cli-bundle/actions/runs/48246568348","at":"2026-12-09T06:54:24Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/wp-cli-bundle/actions/runs/48246568139","at":"2026-12-09T06:48:04Z"}}
