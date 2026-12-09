@@ -8,5 +8,5 @@
 "milestone":null,
 "release":{"tag":"v1.1.0","url":"https://github.com/wp-cli/ai-command/releases/tag/v1.1.0","published_at":"2026-10-30T17:02:13Z"},
 "unreleased":{"total":6,"human":5,"url":"https://github.com/wp-cli/ai-command/compare/v1.1.0...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/ai-command/actions/runs/47961968749","at":"2026-12-08T01:28:22Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/ai-command/actions/runs/47970642761","at":"2026-12-08T02:42:15Z"}}
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/ai-command/actions/runs/48204044675","at":"2026-12-09T01:28:00Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/ai-command/actions/runs/47970642761","at":"2026-12-08T02:42:15Z"}}
 }
