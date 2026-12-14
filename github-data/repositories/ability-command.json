@@ -8,5 +8,5 @@
 "milestone":null,
 "release":{"tag":"v1.0.5","url":"https://github.com/wp-cli/ability-command/releases/tag/v1.0.5","published_at":"2026-11-26T17:36:29Z"},
 "unreleased":{"total":1,"human":1,"url":"https://github.com/wp-cli/ability-command/compare/v1.0.5...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/ability-command/actions/runs/49191804238","at":"2026-12-14T01:31:00Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/ability-command/actions/runs/49056407185","at":"2026-12-13T02:30:52Z"}}
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/ability-command/actions/runs/49191804238","at":"2026-12-14T01:31:00Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/ability-command/actions/runs/49198624511","at":"2026-12-14T02:28:41Z"}}
 }
