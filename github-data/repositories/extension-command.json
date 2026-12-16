@@ -3,7 +3,7 @@
 "default_branch":"main",
 "archived":false,
 "pushed_at":"2026-12-14T17:13:40Z",
-"open_issues":1,
+"open_issues":2,
 "open_pull_requests":1,
 "milestone":{"title":"3.1.1","url":"https://github.com/wp-cli/extension-command/milestone/69","due_on":null,"open":0,"closed":1},
 "release":{"tag":"v3.1.0","url":"https://github.com/wp-cli/extension-command/releases/tag/v3.1.0","published_at":"2026-11-26T17:37:15Z"},
