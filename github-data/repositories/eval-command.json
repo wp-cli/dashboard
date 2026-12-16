@@ -8,5 +8,5 @@
 "milestone":null,
 "release":{"tag":"v3.0.1","url":"https://github.com/wp-cli/eval-command/releases/tag/v3.0.1","published_at":"2026-10-07T08:32:25Z"},
 "unreleased":{"total":15,"human":13,"url":"https://github.com/wp-cli/eval-command/compare/v3.0.1...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/eval-command/actions/runs/49691818052","at":"2026-12-16T01:26:12Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/eval-command/actions/runs/49447201780","at":"2026-12-15T02:41:19Z"}}
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/eval-command/actions/runs/49691818052","at":"2026-12-16T01:26:12Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/eval-command/actions/runs/49700776260","at":"2026-12-16T02:32:30Z"}}
 }
