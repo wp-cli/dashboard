@@ -2,11 +2,11 @@
 "schema":2,
 "default_branch":"main",
 "archived":false,
-"pushed_at":"2026-12-16T22:48:17Z",
+"pushed_at":"2026-12-17T10:58:22Z",
 "open_issues":2,
-"open_pull_requests":1,
-"milestone":{"title":"3.1.1","url":"https://github.com/wp-cli/extension-command/milestone/69","due_on":null,"open":0,"closed":2},
+"open_pull_requests":4,
+"milestone":{"title":"3.1.1","url":"https://github.com/wp-cli/extension-command/milestone/69","due_on":null,"open":0,"closed":3},
 "release":{"tag":"v3.1.0","url":"https://github.com/wp-cli/extension-command/releases/tag/v3.1.0","published_at":"2026-11-26T17:37:15Z"},
-"unreleased":{"total":4,"human":4,"url":"https://github.com/wp-cli/extension-command/compare/v3.1.0...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/extension-command/actions/runs/49949569032","at":"2026-12-17T01:48:05Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/extension-command/actions/runs/49958689752","at":"2026-12-17T02:38:57Z"}}
+"unreleased":{"total":5,"human":5,"url":"https://github.com/wp-cli/extension-command/compare/v3.1.0...main"},
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/extension-command/actions/runs/49949569032","at":"2026-12-17T01:48:05Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/extension-command/actions/runs/50036777668","at":"2026-12-17T10:57:57Z"}}
 }
