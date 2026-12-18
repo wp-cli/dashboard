@@ -8,5 +8,5 @@
 "milestone":{"title":"3.1.1","url":"https://github.com/wp-cli/i18n-command/milestone/45","due_on":null,"open":1,"closed":8},
 "release":{"tag":"v3.1.0","url":"https://github.com/wp-cli/i18n-command/releases/tag/v3.1.0","published_at":"2026-11-26T17:37:28Z"},
 "unreleased":{"total":10,"human":10,"url":"https://github.com/wp-cli/i18n-command/compare/v3.1.0...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/i18n-command/actions/runs/49949236839","at":"2026-12-17T01:25:03Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/i18n-command/actions/runs/49958840598","at":"2026-12-17T02:41:49Z"}}
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/i18n-command/actions/runs/50200083868","at":"2026-12-18T01:25:07Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/i18n-command/actions/runs/49958840598","at":"2026-12-17T02:41:49Z"}}
 }
