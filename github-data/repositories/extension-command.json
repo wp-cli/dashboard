@@ -2,11 +2,11 @@
 "schema":2,
 "default_branch":"main",
 "archived":false,
-"pushed_at":"2026-12-19T11:26:02Z",
+"pushed_at":"2026-12-20T12:58:05Z",
 "open_issues":2,
-"open_pull_requests":2,
+"open_pull_requests":3,
 "milestone":null,
 "release":{"tag":"v3.2.0","url":"https://github.com/wp-cli/extension-command/releases/tag/v3.2.0","published_at":"2026-12-19T11:26:03Z"},
 "unreleased":{"total":0,"human":0,"url":"https://github.com/wp-cli/extension-command/compare/v3.2.0...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/extension-command/actions/runs/50564258017","at":"2026-12-20T01:47:20Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/extension-command/actions/runs/50569929091","at":"2026-12-20T02:22:35Z"}}
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/extension-command/actions/runs/50622792792","at":"2026-12-20T12:19:54Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/extension-command/actions/runs/50569929091","at":"2026-12-20T02:22:35Z"}}
 }
