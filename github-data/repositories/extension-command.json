@@ -4,7 +4,7 @@
 "archived":false,
 "pushed_at":"2026-12-19T11:26:02Z",
 "open_issues":2,
-"open_pull_requests":3,
+"open_pull_requests":2,
 "milestone":null,
 "release":{"tag":"v3.2.0","url":"https://github.com/wp-cli/extension-command/releases/tag/v3.2.0","published_at":"2026-12-19T11:26:03Z"},
 "unreleased":{"total":0,"human":0,"url":"https://github.com/wp-cli/extension-command/compare/v3.2.0...main"},
