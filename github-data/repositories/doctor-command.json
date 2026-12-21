@@ -8,5 +8,5 @@
 "milestone":{"title":"3.0.1","url":"https://github.com/wp-cli/doctor-command/milestone/12","due_on":null,"open":0,"closed":10},
 "release":{"tag":"v3.0.0","url":"https://github.com/wp-cli/doctor-command/releases/tag/v3.0.0","published_at":"2026-08-04T12:54:51Z"},
 "unreleased":{"total":30,"human":28,"url":"https://github.com/wp-cli/doctor-command/compare/v3.0.0...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/doctor-command/actions/runs/50637836659","at":"2026-12-20T14:33:50Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/doctor-command/actions/runs/50637836389","at":"2026-12-20T14:31:52Z"}}
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/doctor-command/actions/runs/50707389024","at":"2026-12-21T01:30:50Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/doctor-command/actions/runs/50637836389","at":"2026-12-20T14:31:52Z"}}
 }
