@@ -8,5 +8,5 @@
 "milestone":null,
 "release":{"tag":"v3.0.3","url":"https://github.com/wp-cli/role-command/releases/tag/v3.0.3","published_at":"2026-12-19T11:27:46Z"},
 "unreleased":{"total":0,"human":0,"url":"https://github.com/wp-cli/role-command/compare/v3.0.3...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/role-command/actions/runs/50943570251","at":"2026-12-22T01:22:16Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/role-command/actions/runs/50714179570","at":"2026-12-21T02:26:02Z"}}
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/role-command/actions/runs/50943570251","at":"2026-12-22T01:22:16Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/role-command/actions/runs/50953656123","at":"2026-12-22T02:25:08Z"}}
 }
