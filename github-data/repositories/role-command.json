@@ -2,11 +2,11 @@
 "schema":2,
 "default_branch":"main",
 "archived":false,
-"pushed_at":"2026-12-22T21:47:37Z",
+"pushed_at":"2026-12-22T22:36:39Z",
 "open_issues":0,
-"open_pull_requests":1,
-"milestone":null,
+"open_pull_requests":0,
+"milestone":{"title":"3.0.4","url":"https://github.com/wp-cli/role-command/milestone/29","due_on":null,"open":0,"closed":1},
 "release":{"tag":"v3.0.3","url":"https://github.com/wp-cli/role-command/releases/tag/v3.0.3","published_at":"2026-12-19T11:27:46Z"},
-"unreleased":{"total":1,"human":1,"url":"https://github.com/wp-cli/role-command/compare/v3.0.3...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/role-command/actions/runs/51103576494","at":"2026-12-22T16:05:25Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/role-command/actions/runs/51103576033","at":"2026-12-22T16:02:36Z"}}
+"unreleased":{"total":2,"human":2,"url":"https://github.com/wp-cli/role-command/compare/v3.0.3...main"},
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/role-command/actions/runs/51188152902","at":"2026-12-22T22:38:02Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/role-command/actions/runs/51188152389","at":"2026-12-22T22:37:09Z"}}
 }
