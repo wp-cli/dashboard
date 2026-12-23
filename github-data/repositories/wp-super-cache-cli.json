@@ -2,11 +2,11 @@
 "schema":2,
 "default_branch":"main",
 "archived":false,
-"pushed_at":"2026-12-23T10:51:14Z",
+"pushed_at":"2026-12-23T11:04:18Z",
 "open_issues":0,
 "open_pull_requests":0,
-"milestone":{"title":"2.1.0","url":"https://github.com/wp-cli/wp-super-cache-cli/milestone/4","due_on":null,"open":0,"closed":1},
+"milestone":{"title":"2.1.0","url":"https://github.com/wp-cli/wp-super-cache-cli/milestone/4","due_on":null,"open":0,"closed":2},
 "release":{"tag":"v2.0.2","url":"https://github.com/wp-cli/wp-super-cache-cli/releases/tag/v2.0.2","published_at":"2026-10-07T08:35:38Z"},
 "unreleased":{"total":15,"human":15,"url":"https://github.com/wp-cli/wp-super-cache-cli/compare/v2.0.2...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/wp-super-cache-cli/actions/runs/51216907505","at":"2026-12-23T01:19:59Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/wp-super-cache-cli/actions/runs/51316378117","at":"2026-12-23T11:04:45Z"}}
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/wp-super-cache-cli/actions/runs/51316378407","at":"2026-12-23T11:05:41Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/wp-super-cache-cli/actions/runs/51316378117","at":"2026-12-23T11:04:45Z"}}
 }
