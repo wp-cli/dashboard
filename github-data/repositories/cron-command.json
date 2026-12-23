@@ -2,11 +2,11 @@
 "schema":2,
 "default_branch":"main",
 "archived":false,
-"pushed_at":"2026-12-22T22:43:54Z",
+"pushed_at":"2026-12-23T13:24:27Z",
 "open_issues":1,
 "open_pull_requests":0,
 "milestone":{"title":"3.0.4","url":"https://github.com/wp-cli/cron-command/milestone/37","due_on":null,"open":0,"closed":6},
 "release":{"tag":"v3.0.3","url":"https://github.com/wp-cli/cron-command/releases/tag/v3.0.3","published_at":"2026-12-19T11:24:44Z"},
-"unreleased":{"total":7,"human":6,"url":"https://github.com/wp-cli/cron-command/compare/v3.0.3...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/cron-command/actions/runs/51216960872","at":"2026-12-23T01:22:30Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/cron-command/actions/runs/51227136333","at":"2026-12-23T10:46:01Z"}}
+"unreleased":{"total":8,"human":7,"url":"https://github.com/wp-cli/cron-command/compare/v3.0.3...main"},
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/cron-command/actions/runs/51343149998","at":"2026-12-23T13:24:47Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/cron-command/actions/runs/51343149592","at":"2026-12-23T13:25:02Z"}}
 }

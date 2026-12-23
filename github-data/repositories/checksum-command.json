@@ -2,11 +2,11 @@
 "schema":2,
 "default_branch":"main",
 "archived":false,
-"pushed_at":"2026-12-22T23:54:09Z",
+"pushed_at":"2026-12-23T13:24:21Z",
 "open_issues":1,
 "open_pull_requests":0,
 "milestone":{"title":"3.0.2","url":"https://github.com/wp-cli/checksum-command/milestone/38","due_on":null,"open":0,"closed":1},
 "release":{"tag":"v3.0.1","url":"https://github.com/wp-cli/checksum-command/releases/tag/v3.0.1","published_at":"2026-10-07T08:29:55Z"},
-"unreleased":{"total":14,"human":14,"url":"https://github.com/wp-cli/checksum-command/compare/v3.0.1...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/checksum-command/actions/runs/51217262151","at":"2026-12-23T01:23:41Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/checksum-command/actions/runs/51227873158","at":"2026-12-23T02:25:53Z"}}
+"unreleased":{"total":15,"human":15,"url":"https://github.com/wp-cli/checksum-command/compare/v3.0.1...main"},
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/checksum-command/actions/runs/51343131019","at":"2026-12-23T13:24:39Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/checksum-command/actions/runs/51343130559","at":"2026-12-23T13:24:56Z"}}
 }
