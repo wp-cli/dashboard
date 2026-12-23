@@ -8,5 +8,5 @@
 "milestone":{"title":"0.4.3","url":"https://github.com/wp-cli/restful/milestone/7","due_on":null,"open":0,"closed":9},
 "release":{"tag":"v0.4.2","url":"https://github.com/wp-cli/restful/releases/tag/v0.4.2","published_at":"2026-04-13T13:30:44Z"},
 "unreleased":{"total":64,"human":57,"url":"https://github.com/wp-cli/restful/compare/v0.4.2...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/restful/actions/runs/51195522972","at":"2026-12-22T23:19:07Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/restful/actions/runs/51195522335","at":"2026-12-22T23:17:21Z"}}
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/restful/actions/runs/51217545413","at":"2026-12-23T01:26:08Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/restful/actions/runs/51195522335","at":"2026-12-22T23:17:21Z"}}
 }
