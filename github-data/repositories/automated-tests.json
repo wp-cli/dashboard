@@ -2,11 +2,11 @@
 "schema":2,
 "default_branch":"main",
 "archived":false,
-"pushed_at":"2026-12-22T14:50:30Z",
+"pushed_at":"2026-12-24T12:15:17Z",
 "open_issues":0,
 "open_pull_requests":0,
 "milestone":{"title":"2.1.0","url":"https://github.com/wp-cli/automated-tests/milestone/5","due_on":null,"open":0,"closed":1},
 "release":{"tag":"v2.0.2","url":"https://github.com/wp-cli/automated-tests/releases/tag/v2.0.2","published_at":"2024-07-22T10:52:52Z"},
-"unreleased":{"total":61,"human":39,"url":"https://github.com/wp-cli/automated-tests/compare/v2.0.2...main"},
-"ci":{"testing":{"conclusion":"failure","url":"https://github.com/wp-cli/automated-tests/actions/runs/51468817704","at":"2026-12-24T01:31:55Z"},"code_quality":null}
+"unreleased":{"total":62,"human":40,"url":"https://github.com/wp-cli/automated-tests/compare/v2.0.2...main"},
+"ci":{"testing":{"conclusion":"failure","url":"https://github.com/wp-cli/automated-tests/actions/runs/51582918130","at":"2026-12-24T12:20:31Z"},"code_quality":null}
 }

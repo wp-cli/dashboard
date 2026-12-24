@@ -2,11 +2,11 @@
 "schema":2,
 "default_branch":"main",
 "archived":false,
-"pushed_at":"2026-12-24T08:37:42Z",
+"pushed_at":"2026-12-24T12:56:26Z",
 "open_issues":0,
 "open_pull_requests":0,
-"milestone":{"title":"0.4.3","url":"https://github.com/wp-cli/restful/milestone/7","due_on":null,"open":0,"closed":9},
+"milestone":{"title":"0.4.3","url":"https://github.com/wp-cli/restful/milestone/7","due_on":null,"open":0,"closed":10},
 "release":{"tag":"v0.4.2","url":"https://github.com/wp-cli/restful/releases/tag/v0.4.2","published_at":"2026-04-13T13:30:44Z"},
-"unreleased":{"total":66,"human":59,"url":"https://github.com/wp-cli/restful/compare/v0.4.2...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/restful/actions/runs/51547239540","at":"2026-12-24T08:41:50Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/restful/actions/runs/51547239063","at":"2026-12-24T08:38:26Z"}}
+"unreleased":{"total":67,"human":60,"url":"https://github.com/wp-cli/restful/compare/v0.4.2...main"},
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/restful/actions/runs/51589573445","at":"2026-12-24T12:58:00Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/restful/actions/runs/51589573150","at":"2026-12-24T12:56:53Z"}}
 }
