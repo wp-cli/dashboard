@@ -2,11 +2,11 @@
 "schema":2,
 "default_branch":"main",
 "archived":false,
-"pushed_at":"2026-12-24T14:03:13Z",
+"pushed_at":"2026-12-24T14:17:29Z",
 "open_issues":0,
 "open_pull_requests":0,
 "milestone":{"title":"3.0.1","url":"https://github.com/wp-cli/doctor-command/milestone/12","due_on":null,"open":0,"closed":15},
 "release":{"tag":"v3.0.0","url":"https://github.com/wp-cli/doctor-command/releases/tag/v3.0.0","published_at":"2026-08-04T12:54:51Z"},
-"unreleased":{"total":39,"human":37,"url":"https://github.com/wp-cli/doctor-command/compare/v3.0.0...main"},
-"ci":{"testing":{"conclusion":"cancelled","url":"https://github.com/wp-cli/doctor-command/actions/runs/51600203201","at":"2026-12-24T14:03:35Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/doctor-command/actions/runs/51600493351","at":"2026-12-24T14:04:02Z"}}
+"unreleased":{"total":40,"human":38,"url":"https://github.com/wp-cli/doctor-command/compare/v3.0.0...main"},
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/doctor-command/actions/runs/51602929202","at":"2026-12-24T14:20:14Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/doctor-command/actions/runs/51602928116","at":"2026-12-24T14:18:01Z"}}
 }
