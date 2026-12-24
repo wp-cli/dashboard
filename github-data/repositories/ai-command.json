@@ -2,11 +2,11 @@
 "schema":2,
 "default_branch":"main",
 "archived":false,
-"pushed_at":"2026-12-23T13:24:10Z",
+"pushed_at":"2026-12-24T08:36:44Z",
 "open_issues":0,
 "open_pull_requests":0,
 "milestone":{"title":"1.1.1","url":"https://github.com/wp-cli/ai-command/milestone/6","due_on":null,"open":0,"closed":5},
 "release":{"tag":"v1.1.0","url":"https://github.com/wp-cli/ai-command/releases/tag/v1.1.0","published_at":"2026-10-30T17:02:13Z"},
-"unreleased":{"total":14,"human":13,"url":"https://github.com/wp-cli/ai-command/compare/v1.1.0...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/ai-command/actions/runs/51481561064","at":"2026-12-24T01:26:36Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/ai-command/actions/runs/51490943696","at":"2026-12-24T02:23:38Z"}}
+"unreleased":{"total":15,"human":14,"url":"https://github.com/wp-cli/ai-command/compare/v1.1.0...main"},
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/ai-command/actions/runs/51547082317","at":"2026-12-24T08:38:32Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/ai-command/actions/runs/51547082063","at":"2026-12-24T08:37:12Z"}}
 }

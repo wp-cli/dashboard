@@ -2,11 +2,11 @@
 "schema":2,
 "default_branch":"main",
 "archived":false,
-"pushed_at":"2026-12-23T13:24:41Z",
+"pushed_at":"2026-12-24T08:37:21Z",
 "open_issues":1,
 "open_pull_requests":1,
 "milestone":{"title":"3.2.1","url":"https://github.com/wp-cli/extension-command/milestone/71","due_on":null,"open":0,"closed":6},
 "release":{"tag":"v3.2.0","url":"https://github.com/wp-cli/extension-command/releases/tag/v3.2.0","published_at":"2026-12-19T11:26:03Z"},
-"unreleased":{"total":8,"human":8,"url":"https://github.com/wp-cli/extension-command/compare/v3.2.0...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/extension-command/actions/runs/51481440603","at":"2026-12-24T01:34:09Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/extension-command/actions/runs/51490921389","at":"2026-12-24T02:23:33Z"}}
+"unreleased":{"total":9,"human":9,"url":"https://github.com/wp-cli/extension-command/compare/v3.2.0...main"},
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/extension-command/actions/runs/51547185191","at":"2026-12-24T08:46:51Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/extension-command/actions/runs/51547184852","at":"2026-12-24T08:38:01Z"}}
 }
