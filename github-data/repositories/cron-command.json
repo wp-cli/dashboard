@@ -8,5 +8,5 @@
 "milestone":{"title":"3.0.4","url":"https://github.com/wp-cli/cron-command/milestone/37","due_on":null,"open":0,"closed":7},
 "release":{"tag":"v3.0.3","url":"https://github.com/wp-cli/cron-command/releases/tag/v3.0.3","published_at":"2026-12-19T11:24:44Z"},
 "unreleased":{"total":12,"human":11,"url":"https://github.com/wp-cli/cron-command/compare/v3.0.3...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/cron-command/actions/runs/51876433310","at":"2026-12-26T01:22:45Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/cron-command/actions/runs/51708581755","at":"2026-12-25T02:21:30Z"}}
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/cron-command/actions/runs/51876433310","at":"2026-12-26T01:22:45Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/cron-command/actions/runs/51883061492","at":"2026-12-26T02:20:04Z"}}
 }

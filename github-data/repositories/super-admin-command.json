@@ -8,5 +8,5 @@
 "milestone":{"title":"3.0.3","url":"https://github.com/wp-cli/super-admin-command/milestone/29","due_on":null,"open":0,"closed":1},
 "release":{"tag":"v3.0.2","url":"https://github.com/wp-cli/super-admin-command/releases/tag/v3.0.2","published_at":"2026-12-19T11:28:55Z"},
 "unreleased":{"total":6,"human":6,"url":"https://github.com/wp-cli/super-admin-command/compare/v3.0.2...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/super-admin-command/actions/runs/51876405614","at":"2026-12-26T01:29:24Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/super-admin-command/actions/runs/51709066111","at":"2026-12-25T02:25:17Z"}}
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/super-admin-command/actions/runs/51876405614","at":"2026-12-26T01:29:24Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/super-admin-command/actions/runs/51883511168","at":"2026-12-26T02:24:02Z"}}
 }
