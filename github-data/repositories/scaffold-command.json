@@ -2,11 +2,11 @@
 "schema":2,
 "default_branch":"main",
 "archived":false,
-"pushed_at":"2026-12-27T08:56:24Z",
+"pushed_at":"2026-12-27T12:25:42Z",
 "open_issues":0,
 "open_pull_requests":0,
-"milestone":{"title":"3.0.6","url":"https://github.com/wp-cli/scaffold-command/milestone/58","due_on":null,"open":0,"closed":8},
+"milestone":{"title":"3.0.6","url":"https://github.com/wp-cli/scaffold-command/milestone/58","due_on":null,"open":0,"closed":9},
 "release":{"tag":"v3.0.5","url":"https://github.com/wp-cli/scaffold-command/releases/tag/v3.0.5","published_at":"2026-12-19T11:28:00Z"},
-"unreleased":{"total":13,"human":13,"url":"https://github.com/wp-cli/scaffold-command/compare/v3.0.5...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/scaffold-command/actions/runs/52084531960","at":"2026-12-27T09:37:06Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/scaffold-command/actions/runs/52084531706","at":"2026-12-27T08:57:00Z"}}
+"unreleased":{"total":14,"human":14,"url":"https://github.com/wp-cli/scaffold-command/compare/v3.0.5...main"},
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/scaffold-command/actions/runs/52108230986","at":"2026-12-27T12:35:31Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/scaffold-command/actions/runs/52108230810","at":"2026-12-27T12:26:18Z"}}
 }
