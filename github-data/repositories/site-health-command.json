@@ -8,5 +8,5 @@
 "milestone":{"title":"1.0.4","url":"https://github.com/wp-cli/site-health-command/milestone/5","due_on":null,"open":0,"closed":4},
 "release":{"tag":"v1.0.3","url":"https://github.com/wp-cli/site-health-command/releases/tag/v1.0.3","published_at":"2026-12-19T11:28:35Z"},
 "unreleased":{"total":9,"human":9,"url":"https://github.com/wp-cli/site-health-command/compare/v1.0.3...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/site-health-command/actions/runs/52201525642","at":"2026-12-28T01:22:56Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/site-health-command/actions/runs/52209288243","at":"2026-12-28T02:25:29Z"}}
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/site-health-command/actions/runs/52425593509","at":"2026-12-29T01:32:29Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/site-health-command/actions/runs/52209288243","at":"2026-12-28T02:25:29Z"}}
 }
