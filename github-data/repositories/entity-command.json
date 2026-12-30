@@ -4,7 +4,7 @@
 "archived":false,
 "pushed_at":"2026-12-29T13:39:54Z",
 "open_issues":8,
-"open_pull_requests":6,
+"open_pull_requests":7,
 "milestone":{"title":"3.0.8","url":"https://github.com/wp-cli/entity-command/milestone/72","due_on":null,"open":0,"closed":10},
 "release":{"tag":"v3.0.7","url":"https://github.com/wp-cli/entity-command/releases/tag/v3.0.7","published_at":"2026-12-19T11:25:33Z"},
 "unreleased":{"total":15,"human":15,"url":"https://github.com/wp-cli/entity-command/compare/v3.0.7...main"},
