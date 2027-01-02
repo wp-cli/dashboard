@@ -3,7 +3,7 @@
 "default_branch":"main",
 "archived":false,
 "pushed_at":"2027-01-02T08:53:17Z",
-"open_issues":1,
+"open_issues":2,
 "open_pull_requests":1,
 "milestone":{"title":"1.0.4","url":"https://github.com/wp-cli/site-health-command/milestone/5","due_on":null,"open":0,"closed":5},
 "release":{"tag":"v1.0.3","url":"https://github.com/wp-cli/site-health-command/releases/tag/v1.0.3","published_at":"2026-12-19T11:28:35Z"},
