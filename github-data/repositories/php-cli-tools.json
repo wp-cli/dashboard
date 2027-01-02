@@ -8,5 +8,5 @@
 "milestone":{"title":"0.13.6","url":"https://github.com/wp-cli/php-cli-tools/milestone/47","due_on":null,"open":0,"closed":1},
 "release":{"tag":"v0.13.5","url":"https://github.com/wp-cli/php-cli-tools/releases/tag/v0.13.5","published_at":"2026-12-24T10:16:58Z"},
 "unreleased":{"total":3,"human":2,"url":"https://github.com/wp-cli/php-cli-tools/compare/v0.13.5...main"},
-"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/php-cli-tools/actions/runs/53068181631","at":"2027-01-01T01:20:04Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/php-cli-tools/actions/runs/53075400318","at":"2027-01-01T02:23:54Z"}}
+"ci":{"testing":{"conclusion":"success","url":"https://github.com/wp-cli/php-cli-tools/actions/runs/53228489718","at":"2027-01-02T01:19:37Z"},"code_quality":{"conclusion":"success","url":"https://github.com/wp-cli/php-cli-tools/actions/runs/53075400318","at":"2027-01-01T02:23:54Z"}}
 }
